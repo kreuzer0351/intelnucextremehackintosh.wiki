@@ -32,11 +32,12 @@ MacOs sequoia
 
 ### Step 2 
 create USB
-Mac OSX extended
-GUI Partition Map
+Name: USB
+Format: Mac OSX extended
+Scheme: GUI Partition Map
 
 ### Step 3
-sudo /Applications/Install\ macOS\ Sequoia.app/Contents/Resources/createinstallmedia --volume /Volumes/macinstall151 /Applications/Install\ macOS\ Sequoia.app --nointeraction
+sudo /Applications/Install\ macOS\ Sequoia.app/Contents/Resources/createinstallmedia --volume /Volumes/USB /Applications/Install\ macOS\ Sequoia.app --nointeraction
 
 ### Step 4
 Download the efi mounter
