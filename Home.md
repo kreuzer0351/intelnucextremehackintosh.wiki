@@ -2,7 +2,7 @@
 ***
 # Intel BXNUC9I9QNX NUC 9 Extreme Hackintosh setup
 
-[Hackintosh project](https://github.com/bemble/Hackintosh-NUC9I7QNX-OpenCore)
+[Hackintosh project](https://github.com/bemble/Hackintosh-NUC9I7QNX-OpenCore)\n
 Follow steps in here for setting up bios
 
 ## Bios Settings
