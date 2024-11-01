@@ -8,15 +8,15 @@ Follow steps in here for setting up bios
 First, restore default BIOS config: F9 - Optimal Defaults
 Configuration
 
-## Advanced
+### Advanced
 USB > Legacy USB Support: Enabled
 
-## Security
+### Security
 Security Features > Intel Platform Trust Technology: Unchecked
 Security Features > Intel Software Guard Extension (SGX): Disabled
 Security Features > Thunderbold Security Level: Legacy mode
 
-## Boot
+### Boot
 Secure Boot > Secure Boot: Disabled
 boot Priority > Fast Boot: Unchecked
 boot Priority > Network Boot: Disabled
@@ -24,7 +24,7 @@ boot Priority > Ethernet1 Boot: Unchecked
 boot Priority > Ethernet2 Boot: Unchecked
 
 
-
+## Procedure
 
 ### Step 1
 Download the latest version of macos from the store.
