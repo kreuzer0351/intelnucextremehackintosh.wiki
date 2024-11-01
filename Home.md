@@ -1,3 +1,5 @@
+
+***
 # Intel BXNUC9I9QNX NUC 9 Extreme Hackintosh setup
 
 [Hackintosh project](https://github.com/bemble/Hackintosh-NUC9I7QNX-OpenCore)
@@ -55,4 +57,4 @@ Using efi mount tool add efi folder to newly created USB
 install MAC on intel nuc
 
 ### Step 8 
-Once installed successfully, use efi mounter to add efi folder to boot disk.
+Once installed successfully, use efi mounter to add efi folder to boot disk.````
