@@ -1,8 +1,8 @@
 
 ***
 # Intel BXNUC9I9QNX NUC 9 Extreme Hackintosh setup
+[Hackintosh project](https://github.com/bemble/Hackintosh-NUC9I7QNX-OpenCore)
 
-[Hackintosh project](https://github.com/bemble/Hackintosh-NUC9I7QNX-OpenCore)\n
 Follow steps in here for setting up bios
 
 ## Bios Settings
@@ -15,14 +15,22 @@ USB > Legacy USB Support: Enabled
 
 ### Security
 Security Features > Intel Platform Trust Technology: Unchecked
+
 Security Features > Intel Software Guard Extension (SGX): Disabled
+
 Security Features > Thunderbold Security Level: Legacy mode
+
+
 
 ### Boot
 Secure Boot > Secure Boot: Disabled
+
 boot Priority > Fast Boot: Unchecked
+
 boot Priority > Network Boot: Disabled
+
 boot Priority > Ethernet1 Boot: Unchecked
+
 boot Priority > Ethernet2 Boot: Unchecked
 
 
@@ -57,4 +65,4 @@ Using efi mount tool add efi folder to newly created USB
 install MAC on intel nuc
 
 ### Step 8 
-Once installed successfully, use efi mounter to add efi folder to boot disk.````
+Once installed successfully, use efi mounter to add efi folder to boot disk.
